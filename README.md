@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @BaselGehad
-- 👀 I’m interested in JS
-- 🌱 I’m currently learning front end track
-<!-- - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ... -->
+### Hi there 👋
 
-<!---
-BaselGehad/BaselGehad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm **Bassel Gehad**, a petroleum engineering graduate of the Faculty of Petroleum and Mining Engineering, Suez University.
+
+- 🛠️ Piping construction engineer at **Petrojet**
+- 🤖 AI enthusiast — I like building small, useful tools with it
+- 🌱 Always learning, always tinkering
+
+_Still surprised by how far a well-asked question can go._
